@@ -1,0 +1,21 @@
+{
+  "ticket": {
+    "enabled": true,
+    "logChannel": ""
+  },
+  "interview": {
+    "enabled": true,
+    "questions": [
+      "What is your name?",
+      "How old are you?",
+      "Why do you want staff?",
+      "Experience?"
+    ],
+    "logChannel": ""
+  },
+  "moderation": {
+    "allowKick": true,
+    "allowBan": true,
+    "allowClear": true
+  }
+}
